@@ -22,7 +22,7 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 <body><main>
 <nav><a href="./">English</a> · Türkçe · <a href="#kvkk">KVKK Aydınlatma Metni</a></nav>
 <section id="tr" lang="tr">
-<p><strong>Lokum Sort Gizlilik Politikası</strong><br>Yürürlük: 29 Kasım 2026 · Sürüm 1.0</p>
+<p><strong>Lokum Sort Gizlilik Politikası</strong><br>Yürürlük: 30 Kasım 2026 · Sürüm 1.0</p>
 <h3>1. Biz kimiz</h3>
 <p>Lokum Sort'u Türkiye'de yaşayan bağımsız bir geliştirici yayınlar. Şirket değildir.</p>
 <ul>
@@ -35,14 +35,14 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 <li>Oyun internetsiz oynanır. Hesap, giriş ve oyun sunucusu yoktur.</li>
 <li>Oyun ilerlemen yalnız cihazında saklanır. Biz göremeyiz.</li>
 <li>Ücretsiz sürümde Google AdMob reklamları vardır. Reklam için cihaz verisi Google'a gider.</li>
-<li>İzin verirsen oyun istatistikleri Google Analytics for Firebase'e gider. Vermezsen gitmez.</li>
+<li>Türkiye'de oyun istatistiği hiç toplanmaz. Başka ülkelerde yalnız izin verirsen Google Analytics for Firebase'e gider; vermezsen gitmez.</li>
 <li>Seçimlerini Ayarlar › Gizlilik'ten istediğin an değiştirebilirsin. Hiçbir seçim oyunu engellemez.</li>
 </ul>
 <h3>3. Cihazında kalan veriler</h3>
 <div class="table"><table><thead><tr><th>Veri</th><th>Neden</th></tr></thead><tbody><tr><td>Bölüm, jeton, güçlendiriciler, günlük ödül günü</td><td>Kaldığın yerden devam etmek</td></tr><tr><td>Son reklam zamanı, reklamsız bölüm sayacı</td><td>Reklam sıklığını sınırlamak</td></tr><tr><td>Titreşim, dil, gizlilik seçimlerin</td><td>Ayarlarını hatırlamak</td></tr><tr><td>Cihaz performans ölçümü</td><td>Görüntü kalitesini cihazına uydurmak</td></tr></tbody></table></div>
 <p>Bu veriler bize gönderilmez. Uygulamayı silmek ya da uygulama verisini temizlemek hepsini siler.</p>
 <h3>4. Gönderilen veriler: özet</h3>
-<div class="table"><table><thead><tr><th>Alıcı</th><th>Ne zaman</th><th>Ne</th><th>Neden</th></tr></thead><tbody><tr><td>Google (AdMob, reklam)</td><td>Reklam gösterildiğinde</td><td>IP adresi, reklam kimliği, app set ID, uygulama etkileşimleri, tanılama</td><td>Reklam göstermek ve ölçmek, dolandırıcılığı önlemek</td></tr><tr><td>Google (Analytics for Firebase)</td><td><strong>Yalnız izin verirsen</strong></td><td>Oyun olayları, uygulamaya özel rastgele kimlik, cihaz ve uygulama bilgisi, IP'den kaba konum</td><td>Zor bölümleri bulmak, oyunu iyileştirmek</td></tr><tr><td>Google Play (uygulama içi güncelleme, Android)</td><td>Ana menü açıldığında, açılış başına bir kez</td><td>Cihaz bilgisi, uygulama sürümü</td><td>Yeni sürüm var mı ve boyutu ne, bakmak. Şifreli gider, paylaşılmaz</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Alıcı</th><th>Ne zaman</th><th>Ne</th><th>Neden</th></tr></thead><tbody><tr><td>Google (AdMob, reklam)</td><td>Reklam gösterildiğinde</td><td>IP adresi, reklam kimliği, app set ID, uygulama etkileşimleri, tanılama</td><td>Reklam göstermek ve ölçmek, dolandırıcılığı önlemek</td></tr><tr><td>Google (Analytics for Firebase)</td><td><strong>Türkiye'de hiç; başka ülkelerde yalnız izin verirsen</strong></td><td>Oyun olayları, uygulamaya özel rastgele kimlik, cihaz ve uygulama bilgisi, IP'den kaba konum</td><td>Zor bölümleri bulmak, oyunu iyileştirmek</td></tr><tr><td>Google Play (uygulama içi güncelleme, Android)</td><td>Ana menü açıldığında, açılış başına bir kez</td><td>Cihaz bilgisi, uygulama sürümü</td><td>Yeni sürüm var mı ve boyutu ne, bakmak. Şifreli gider, paylaşılmaz</td></tr></tbody></table></div>
 <p>Verinin tamamı aktarımda şifrelenir (TLS).</p>
 <h3>5. Reklam: Google AdMob</h3>
 <ul>
@@ -56,7 +56,8 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 </ul>
 <h3>6. Oyun istatistikleri: Google Analytics for Firebase</h3>
 <ul>
-<li><strong>Varsayılan kapalıdır.</strong> İlk açılışta sorarız. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de Google'ın rıza formundaki seçimin geçerlidir.</li>
+<li><strong>Türkiye'de kapalıdır ve açılamaz.</strong> Cihazının bölgesi Türkiye ya da dili Türkçe ise oyun istatistiği hiç toplanmaz, sorulmaz ve cihazdaki analitik kimliği sıfırlanır.</li>
+<li><strong>Başka ülkelerde varsayılan kapalıdır.</strong> İlk açılışta sorarız. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de Google'ın rıza formundaki seçimin geçerlidir.</li>
 <li>Ne gider: bölüm başlangıç ve bitiş olayları (hamle, süre, yıldız), takılma, güçlendirici kullanımı, reklam gösterimi ve ödüllü reklam kabulü. Bunlarla birlikte uygulamaya özel rastgele bir kimlik (app instance ID), cihaz modeli, işletim sistemi, dil ve maskeli IP adresinden çıkarılan kaba konum gider.</li>
 <li>Ne gitmez: adın, e-postan, reklam kimliğin. Firebase'de reklam kimliği toplamasını kapattık.</li>
 <li>Bu veri <strong>anonim değildir.</strong> Rastgele kimlik seni doğrudan tanımlamaz, ama aynı kurulumdan gelen olayları birbirine bağlar.</li>
@@ -101,7 +102,7 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 </section>
 <section id="kvkk" lang="tr">
 <h2>Lokum Sort: Kişisel Verilerin Korunması Kanunu Kapsamında Aydınlatma Metni</h2>
-<p>Yürürlük: 29 Kasım 2026</p>
+<p>Yürürlük: 30 Kasım 2026</p>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Lokum Sort oyununu oynarken işlenen kişisel verilerin hakkında seni bilgilendiriyoruz.</p>
 <h3>1. Veri sorumlusu</h3>
 <ul>
@@ -109,14 +110,14 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 <li>E-posta: <a href="mailto:lokumsort@gmail.com">lokumsort@gmail.com</a></li>
 </ul>
 <h3>2. Hangi veriler işlenir</h3>
-<div class="table"><table><thead><tr><th>Kategori</th><th>Veri</th><th>Ne zaman</th></tr></thead><tbody><tr><td>İşlem güvenliği ve cihaz</td><td>IP adresi, Android reklam kimliği, app set ID, cihaz modeli, işletim sistemi, dil</td><td>Reklam gösterildiğinde</td></tr><tr><td>Kullanım</td><td>Uygulama içi etkileşimler (açılış, dokunuş, reklam izleme), tanılama (çökme kaydı, açılış süresi, takılma oranı, enerji kullanımı)</td><td>Reklam gösterildiğinde</td></tr><tr><td>Oyun istatistiği</td><td>Bölüm, hamle, süre, takılma, güçlendirici ve reklam olayları; uygulamaya özel rastgele kimlik; IP'den kaba konum</td><td><strong>Yalnız izin verirsen</strong></td></tr><tr><td>İletişim</td><td>E-posta adresin ve yazdıkların</td><td>Bize yazarsan</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Kategori</th><th>Veri</th><th>Ne zaman</th></tr></thead><tbody><tr><td>İşlem güvenliği ve cihaz</td><td>IP adresi, Android reklam kimliği, app set ID, cihaz modeli, işletim sistemi, dil</td><td>Reklam gösterildiğinde</td></tr><tr><td>Kullanım</td><td>Uygulama içi etkileşimler (açılış, dokunuş, reklam izleme), tanılama (çökme kaydı, açılış süresi, takılma oranı, enerji kullanımı)</td><td>Reklam gösterildiğinde</td></tr><tr><td>Oyun istatistiği</td><td>Bölüm, hamle, süre, takılma, güçlendirici ve reklam olayları; uygulamaya özel rastgele kimlik; IP'den kaba konum</td><td><strong>Türkiye'de toplanmaz.</strong> Cihazının bölgesi Türkiye değilse ve dili Türkçe değilse, yalnız izin verirsen</td></tr><tr><td>İletişim</td><td>E-posta adresin ve yazdıkların</td><td>Bize yazarsan</td></tr></tbody></table></div>
 <p>Oyun ilerlemen, jetonların ve ayarların yalnız cihazında saklanır. Bize gönderilmez.</p>
 <h3>3. Amaç, hukuki sebep ve toplama yöntemi</h3>
 <p>Veriler, uygulamaya gömülü yazılım bileşenleri (SDK) aracılığıyla <strong>otomatik yollarla</strong> toplanır. İletişim verisi ise bize yazdığında senden toplanır.</p>
-<div class="table"><table><thead><tr><th>Amaç</th><th>Veri</th><th>Hukuki sebep (KVKK)</th></tr></thead><tbody><tr><td>Kişiselleştirilmiş reklam göstermek ve ölçmek</td><td>İşlem güvenliği ve cihaz, kullanım</td><td><strong>Açık rıza</strong> (m.5/1). 5. bölüm sonunda ayrıca sorulur</td></tr><tr><td>Kişiselleştirilmemiş reklam göstermek; reklam sıklığını sınırlamak; reklam dolandırıcılığını önlemek</td><td>İşlem güvenliği ve cihaz, kullanım</td><td>Temel hak ve özgürlüklerine zarar vermemek kaydıyla <strong>meşru menfaat</strong> (m.5/2-f). Ücretsiz oyunun reklamla finanse edilmesi</td></tr><tr><td>Oyunu iyileştirmek: zor bölümleri ve takılma noktalarını bulmak</td><td>Oyun istatistiği</td><td><strong>Açık rıza</strong> (m.5/1). İlk açılışta ayrıca sorulur; varsayılan kapalıdır</td></tr><tr><td>Başvurunu ve sorunu yanıtlamak</td><td>İletişim</td><td><strong>Hakkın tesisi, kullanılması veya korunması</strong> (m.5/2-e) ve <strong>hukuki yükümlülük</strong> (m.5/2-ç; KVKK m.13 cevap yükümlülüğü)</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Amaç</th><th>Veri</th><th>Hukuki sebep (KVKK)</th></tr></thead><tbody><tr><td>Kişiselleştirilmiş reklam göstermek ve ölçmek</td><td>İşlem güvenliği ve cihaz, kullanım</td><td><strong>Açık rıza</strong> (m.5/1). 5. bölüm sonunda ayrıca sorulur</td></tr><tr><td>Kişiselleştirilmemiş reklam göstermek; reklam sıklığını sınırlamak; reklam dolandırıcılığını önlemek</td><td>İşlem güvenliği ve cihaz, kullanım</td><td>Temel hak ve özgürlüklerine zarar vermemek kaydıyla <strong>meşru menfaat</strong> (m.5/2-f). Ücretsiz oyunun reklamla finanse edilmesi</td></tr><tr><td>Oyunu iyileştirmek: zor bölümleri ve takılma noktalarını bulmak</td><td>Oyun istatistiği</td><td>Türkiye'de bu işleme <strong>yapılmaz</strong>. Türkiye dışında <strong>açık rıza</strong> (m.5/1); ilk açılışta ayrıca sorulur, varsayılan kapalıdır</td></tr><tr><td>Başvurunu ve sorunu yanıtlamak</td><td>İletişim</td><td><strong>Hakkın tesisi, kullanılması veya korunması</strong> (m.5/2-e) ve <strong>hukuki yükümlülük</strong> (m.5/2-ç; KVKK m.13 cevap yükümlülüğü)</td></tr></tbody></table></div>
 <p>Açık rızanı istediğin an Ayarlar › Gizlilik'ten geri alabilirsin. Geri almak oyunu engellemez.</p>
 <h3>4. Kimlere ve hangi amaçla aktarılır</h3>
-<div class="table"><table><thead><tr><th>Alıcı</th><th>Ülke</th><th>Amaç</th><th>Rolü</th></tr></thead><tbody><tr><td>Google LLC ve bağlı şirketleri (AdMob)</td><td>Başta ABD olmak üzere yurt dışı</td><td>Reklam gösterimi, ölçüm, dolandırıcılık önleme</td><td>Google'ın kendi koşullarına göre</td></tr><tr><td>Google LLC ve bağlı şirketleri (Google Analytics for Firebase)</td><td>Başta ABD olmak üzere yurt dışı</td><td>Oyun istatistikleri (yalnız izin verirsen)</td><td>Bizim adımıza veri işleyen</td></tr><tr><td>Yetkili kamu kurumları</td><td>Türkiye</td><td>Kanuni talep olursa</td><td>—</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Alıcı</th><th>Ülke</th><th>Amaç</th><th>Rolü</th></tr></thead><tbody><tr><td>Google LLC ve bağlı şirketleri (AdMob)</td><td>Başta ABD olmak üzere yurt dışı</td><td>Reklam gösterimi, ölçüm, dolandırıcılık önleme</td><td>Google'ın kendi koşullarına göre</td></tr><tr><td>Google LLC ve bağlı şirketleri (Google Analytics for Firebase)</td><td>Başta ABD olmak üzere yurt dışı</td><td>Oyun istatistikleri: Türkiye'den aktarılmaz; Türkiye dışında yalnız izin verirsen</td><td>Bizim adımıza veri işleyen</td></tr><tr><td>Yetkili kamu kurumları</td><td>Türkiye</td><td>Kanuni talep olursa</td><td>—</td></tr></tbody></table></div>
 <p><strong>Yurt dışına aktarım hakkında:</strong> Bu alıcıların sunucuları Türkiye dışındadır. Bu yüzden verin, oyun açıkken cihazından doğrudan yurt dışına gider. Kişisel Verileri Koruma Kurulu henüz hiçbir ülke için yeterlilik kararı vermemiştir. Aktarım için KVKK m.9'daki uygun güvencelerin (Kurul'un standart sözleşmesi) bu sağlayıcılarla kurulması üzerinde çalışıyoruz. Durum değiştiğinde bu bölümü güncelleyeceğiz. Aktarımın riskleri şunlardır: alıcı ülkenin koruma düzeyi Türkiye'deki düzeyle aynı olmayabilir ve haklarını orada kullanman daha zor olabilir. Oyun istatistiği gönderimini kapatarak bu verinin aktarımını durdurabilirsin.</p>
 <h3>5. Saklama süresi</h3>
 <ul>
