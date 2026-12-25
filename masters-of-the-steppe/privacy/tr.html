@@ -20,9 +20,9 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 </style>
 </head>
 <body><main>
-<nav><a href="./">English</a> · Türkçe · <a href="#kvkk">KVKK Aydınlatma Metni</a></nav>
+<nav><a href="./">English</a> · Türkçe · <a href="fr.html">Français</a> · <a href="#kvkk">KVKK Aydınlatma Metni</a></nav>
 <section id="tr" lang="tr">
-<p><strong>Bozkırın Efendileri Gizlilik Politikası</strong><br>Yürürlük: 24 Aralık 2026 · Sürüm 1.3</p>
+<p><strong>Bozkırın Efendileri Gizlilik Politikası</strong><br>Yürürlük: 25 Aralık 2026 · Sürüm 1.4</p>
 <h3>1. Biz kimiz</h3>
 <p>Bozkırın Efendileri'ni (İngilizce adı Masters of the Steppe) Türkiye'de yaşayan bağımsız bir geliştirici yayımlar. Şirket değildir.</p>
 <ul>
@@ -36,36 +36,42 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 <li>Oyun internetsiz oynanır. Hesap ve oyun sunucusu yoktur.</li>
 <li>İlerlemen yalnız cihazında durur.</li>
 <li>Oyunda Google AdMob reklamları vardır. Reklam için cihaz verisi Google'a gider; bu Türkiye'de de böyledir.</li>
-<li>Türkiye'de Firebase ile oyun istatistiği ve çökme raporu toplanmaz. Başka ülkelerde toplanır, menüden kapatılır.</li>
+<li>Türkiye'de Firebase ile oyun istatistiği ve çökme raporu toplanmaz. Kanada'da yalnız sen izin verirsen toplanır. Başka ülkelerde toplanır, menüden kapatılır.</li>
 <li>İstersen oyun sana günün atışını telefon bildirimiyle hatırlatır. Bildirimi telefonun kendisi kurar, bunun için hiçbir yere veri gitmez. Ayarlardan kapatırsın.</li>
+<li>iPhone'da bazı kartlarda çıkan paylaş düğmesi bir resim hazırlar ve telefonunun kendi paylaşım sayfasına verir. Nereye gideceğini sen seçersin; oyun kendiliğinden hiçbir yere göndermez, resimde adın yoktur.</li>
 <li>Hiçbir seçim oyunu engellemez.</li>
 </ul>
 <h3>3. Hangi veri kime gider</h3>
-<div class="table"><table><thead><tr><th>Alıcı</th><th>Ne zaman</th><th>Ne</th><th>Neden</th></tr></thead><tbody><tr><td>Google UMP (rıza)</td><td>Çevrimiçi her açılışta</td><td>IP'den kaba konum, performans ve etkileşim bilgisi</td><td>Rıza formu gerekli mi, bakmak; yanıtını saklamak</td></tr><tr><td>Google AdMob (reklam)</td><td>Rıza akışı bitince, koşu dışında</td><td>IP'den kaba konum, cihaz kimlikleri, etkileşimler, görülen reklamlar, çökme ve performans verisi</td><td>Reklam göstermek, ölçmek, sahteciliği önlemek</td></tr><tr><td>Google Analytics for Firebase</td><td><strong>Türkiye'de hiç.</strong> AEA, Birleşik Krallık ve İsviçre'de yalnız rıza verirsen. Diğer ülkelerde menüdeki bilgi satırı göründükten sonra, sen kapatana dek</td><td>Oyun olayları (§ 5), kuruluma özel rastgele kimlik, cihaz kimliği, cihaz ve uygulama bilgisi, IP'den kaba konum</td><td>Oyunu iyileştirmek</td></tr><tr><td>Firebase Crashlytics</td><td><strong>Türkiye'de hiç.</strong> Diğer ülkelerde sen kapatana dek; <strong>AEA'da da rıza formundan bağımsız</strong></td><td>Çökme kaydı, cihaz ve sistem bilgisi, kurulum kimlikleri</td><td>Çökmeleri düzeltmek</td></tr><tr><td>GitHub (sürüm kontrolü)</td><td>Oyun çevrimiçi açıldığında ve uzun aradan sonra geri döndüğünde</td><td>IP adresi ve olağan bağlantı bilgisi; oyun hesabı, kimlik ya da ilerleme gitmez</td><td>Yeni sürüm olup olmadığına bakmak</td></tr></tbody></table></div>
-<p>Türkiye ölçütü cihazda belirlenir: bölgen Türkiye ya da sistem dilin Türkçe ise. Android'de telefondaki dil listesine ve SIM kartın ülkesine de bakılır; bu bilgi telefondan çıkmaz, izin istemez.</p>
+<div class="table"><table><thead><tr><th>Alıcı</th><th>Ne zaman</th><th>Ne</th><th>Neden</th></tr></thead><tbody><tr><td>Google UMP (rıza)</td><td>Çevrimiçi her açılışta</td><td>IP'den kaba konum, performans ve etkileşim bilgisi</td><td>Rıza formu gerekli mi, bakmak; yanıtını saklamak</td></tr><tr><td>Google AdMob (reklam)</td><td>Rıza akışı bitince, koşu dışında</td><td>IP'den kaba konum, cihaz kimlikleri, etkileşimler, görülen reklamlar, çökme ve performans verisi</td><td>Reklam göstermek, ölçmek, sahteciliği önlemek</td></tr><tr><td>Google Analytics for Firebase</td><td><strong>Türkiye'de hiç.</strong> AEA, Birleşik Krallık ve İsviçre'de yalnız rıza verirsen. Kanada'da yalnız sorumuza "evet" dersen. Diğer ülkelerde menüdeki bilgi satırı göründükten sonra, sen kapatana dek</td><td>Oyun olayları (§ 5), kuruluma özel rastgele kimlik, cihaz kimliği, cihaz ve uygulama bilgisi, IP'den kaba konum</td><td>Oyunu iyileştirmek</td></tr><tr><td>Firebase Crashlytics</td><td><strong>Türkiye'de hiç.</strong> Kanada'da yalnız sorumuza "evet" dersen. Diğer ülkelerde sen kapatana dek; <strong>AEA'da da rıza formundan bağımsız</strong></td><td>Çökme kaydı, cihaz ve sistem bilgisi, kurulum kimlikleri</td><td>Çökmeleri düzeltmek</td></tr><tr><td>GitHub (sürüm kontrolü)</td><td>Oyun çevrimiçi açıldığında ve uzun aradan sonra geri döndüğünde</td><td>IP adresi ve olağan bağlantı bilgisi; oyun hesabı, kimlik ya da ilerleme gitmez</td><td>Yeni sürüm olup olmadığına bakmak</td></tr></tbody></table></div>
+<p>Türkiye ölçütü cihazda belirlenir: bölgen Türkiye ya da sistem dilin Türkçe ise. Kanada ölçütü de cihazdadır: bölgen Kanada ise. Android'de telefondaki dil listesine ve SIM kartın ülkesine de bakılır; bu bilgi telefondan çıkmaz, izin istemez.</p>
 <p><strong>Android sürümü:</strong> Google Analytics for Firebase ve Firebase Crashlytics şu an Android sürümünde hiçbir ülkede yoktur. Reklam için kullanılan cihaz kimliği Android reklam kimliğidir.</p>
 <h3>4. Reklam</h3>
 <ul>
 <li>Reklam ağı yalnız Google'dır. İçerik PG derecesiyle sınırlıdır. Koşu sırasında reklam yoktur. Bölüm sonu reklamı en erken 5. bölümden sonra çıkar; ödüllü reklamı sen başlatırsın.</li>
-<li><strong>Google formunun gerekmediği ülkelerde, Türkiye dahil:</strong> reklam türünü ayrı bir kartta sorarız. "Genel reklam"ı seçersen iPhone'un izleme izni sorulmaz. "Kişisel reklam"ı seçersen iPhone ayrıca sorar; orada reddedersen reklam yine kişiselleştirilmez. Kararını ana menü › dişli › "Veri ve gizlilik" › "Kişisel reklam" ile değiştirirsin.</li>
+<li>Reklamla ilgili sorular ilk bölümü kazandıktan sonra gelir; o zamana dek reklam yazılımı başlamaz (menüden "Kişisel reklam"ı kendin açarsan o an başlar).</li>
+<li><strong>Türkiye:</strong> reklam türünü ayrı bir kartta sorarız. "Genel reklam"ı seçersen iPhone'un izleme izni sorulmaz. "Kişisel reklam"ı seçersen iPhone ayrıca sorar; orada reddedersen reklam yine kişiselleştirilmez.</li>
+<li><strong>Google formunun gerekmediği öteki ülkeler:</strong> yalnız iPhone'un izleme izni sorulur; izin vermezsen reklam kişiselleştirilmez.</li>
+<li>Türkiye'de ve bu ülkelerde kararını ana menü › dişli › "Veri ve gizlilik" › "Kişisel reklam" ile değiştirirsin.</li>
 <li><strong>AEA, Birleşik Krallık, İsviçre:</strong> Google'ın rıza formu çıkar. Seçimini ana menü › dişli › "Veri ve gizlilik" › "Google reklam seçimleri" ile değiştirirsin; düğme, oyun çevrimiçiyken ve Google bulunduğun yerde bunu istediğinde görünür.</li>
 <li>Kişiselleştirilmemiş reklam da veri kullanır: Google cihaz verisini sıklığı sınırlamak ve toplu ölçüm için işler.</li>
-<li><strong>Android</strong>'in ayrı bir izleme sorusu yoktur: yalnız karttaki ya da Google'ın formundaki seçimin geçerlidir.</li>
+<li><strong>Android</strong>'in ayrı bir izleme sorusu yoktur: Türkiye'de karttaki, AEA'da Google'ın formundaki seçimin geçerlidir; öteki ülkelerde reklam, menüden "Kişisel reklam"ı açmadıkça kişiselleştirilmez.</li>
 <li>iPhone'da izleme iznini Ayarlar › Gizlilik ve Güvenlik › İzleme'den kapatabilirsin. Android'de reklam kimliğini telefonun ayarlarında Google › Reklamlar altından silebilir ya da sıfırlayabilirsin (adı telefona göre değişebilir).</li>
 <li>Google'ın veri kullanımı: <a href="https://policies.google.com/technologies/partner-sites">Google ortak siteleri</a> · <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></li>
 </ul>
 <h3>5. Oyun istatistiği ve çökme raporu</h3>
 <ul>
 <li><strong>Türkiye'de kapalıdır, açılamaz.</strong></li>
-<li>Giden olaylar: bölüm başlangıcı ve sonu (sonuç, yıldız, altın), kayıpta neden, savaş meclisi seçimi, reklam teklifi ve gösterimi, dirilme, altının neye harcandığı, hangi ipucunun ve hikâye sahnesinin görüldüğü, günün atışı (puan ve seri), hatırlatma sorusunun yanıtı, ilk ekran süresi, kayıt dosyası hataları, saat tutarsızlığı. Firebase'in kendi oturum ve açılış olayları da vardır.</li>
+<li>Giden olaylar: bölüm başlangıcı ve sonu (sonuç, yıldız, altın), kayıpta neden, savaş meclisi seçimi, reklam teklifi ve gösterimi, dirilme, altının neye harcandığı, hangi ipucunun ve hikâye sahnesinin görüldüğü, günün atışı (puan ve seri), akın (metre, kale, seçilen kart), haftanın işleri ve sandığı, paylaş düğmesinin kullanılıp kullanılmadığı (resmin nereye gittiği değil), hatırlatma sorusunun yanıtı, ilk ekran süresi, kayıt dosyası hataları, saat tutarsızlığı. Firebase'in kendi oturum ve açılış olayları da vardır.</li>
 <li>Adın, e-postan ve serbest metin gitmez.</li>
+<li><strong>Kanada:</strong> ilk bölümü kazandıktan sonra bu veriyi toplayıp toplayamayacağımızı sorarız. "Evet" demeden hiçbir şey gitmez. O ana dek yaptıkların oyunun belleğinde bekler: "evet" dersen izin verdiğin bilgisiyle birlikte gider, "hayır" dersen ya da oyunu kapatırsan silinir. "Evet" demeden çökme raporu da tutulmaz. "Evet"in oyun istatistiği ve çökme raporu içindir, reklam için değil: Kanada'da bu istatistikte reklam kimliği kullanılmaz.</li>
 <li>Bu veri <strong>anonim değildir</strong>: rastgele kimlik aynı kurulumdan gelen olayları birbirine bağlar.</li>
 <li>Kapatmak: ana menü › dişli › "Veri ve gizlilik" › "Veri toplama". Analitik hemen durur ve kimliği sıfırlanır. Çökme raporu ayarı bir sonraki açılıştan geçerlidir.</li>
 </ul>
 <h3>6. Hukuki dayanak</h3>
 <div class="table"><table><thead><tr><th>İşleme</th><th>AB / BK (GDPR)</th><th>Türkiye (KVKK)</th></tr></thead><tbody><tr><td>Kişiselleştirilmiş reklam</td><td>Rıza</td><td>Açık rıza</td></tr><tr><td>Kişiselleştirilmemiş ya da sınırlı reklam</td><td>Google formundaki seçimine göre rıza ya da meşru menfaat</td><td>Meşru menfaat</td></tr><tr><td>Oyun istatistiği</td><td>Rıza</td><td>Yapılmaz</td></tr><tr><td>Çökme raporu</td><td>Meşru menfaat</td><td>Yapılmaz</td></tr></tbody></table></div>
+<p>Kanada'da oyun istatistiği ve çökme raporu açık rızana dayanır.</p>
 <h3>7. Yurt dışına aktarım</h3>
-<p>Google'ın sunucuları Türkiye dışındadır. Türkiye'deki oyuncular için durum <a href="#kvkk">KVKK Aydınlatma Metni</a> § 4'te yazılıdır.</p>
+<p>Google'ın sunucuları Türkiye dışındadır. Kanada'daki oyuncular için bu, eyaletinin ve ülkenin dışı demektir; oradaki yasa veriyi farklı koruyabilir. Türkiye'deki oyuncular için durum <a href="#kvkk">KVKK Aydınlatma Metni</a> § 4'te yazılıdır.</p>
 <h3>8. Saklama</h3>
 <ul>
 <li>Cihazdaki kayıt: oyunu silene dek (iCloud yedeği ayrıca).</li>
@@ -75,9 +81,9 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 <li>Yazışma: talebini yanıtlamak ve yanıtladığımızı gösterebilmek için gerektiği sürece.</li>
 </ul>
 <h3>9. Haklar</h3>
-<p>Türkiye için <a href="#kvkk">KVKK Aydınlatma Metni</a> § 6. AB ve BK'de erişim, düzeltme, silme, kısıtlama, itiraz, taşınabilirlik, rızayı geri alma ve denetim makamına şikâyet hakkın var. ABD eyaletlerinde bilgi alma, silme ve kişiselleştirilmiş reklama itiraz hakkın olabilir; itiraz için "Kişisel reklam"ı kapat. Başvuru: § 1'deki e-posta, en geç 30 gün.</p>
+<p>Türkiye için <a href="#kvkk">KVKK Aydınlatma Metni</a> § 6. AB ve BK'de erişim, düzeltme, silme, kısıtlama, itiraz, taşınabilirlik, rızayı geri alma ve denetim makamına şikâyet hakkın var. Kanada'da hangi verini tuttuğumuzu sorabilir, düzeltilmesini ya da silinmesini isteyebilir, rızanı geri alabilirsin; kişisel bilgilerin korunmasından § 1'deki geliştirici sorumludur, şikâyetini <a href="https://www.priv.gc.ca/en/">Kanada Gizlilik Komiserliği</a>'ne, Québec'te <a href="https://www.cai.gouv.qc.ca/">Commission d'accès à l'information</a>'a yapabilirsin. ABD eyaletlerinde bilgi alma, silme ve kişiselleştirilmiş reklama itiraz hakkın olabilir; itiraz için "Kişisel reklam"ı kapat. Başvuru: § 1'deki e-posta, en geç 30 gün.</p>
 <h3>10. Çocuklar</h3>
-<p>Oyun genel kitle içindir, 13 yaş altına yönelik değildir ve yaş sormaz. 18 yaşından küçüksen reklam ve veri seçimlerini velinle birlikte yap. 13 yaş altı bir çocuğun verisini işlediğimizi öğrenirsek denetimimizdeki veriyi sileriz.</p>
+<p>Oyun genel kitle içindir, 13 yaş altına yönelik değildir ve yaş sormaz. 18 yaşından küçüksen reklam ve veri seçimlerini velinle birlikte yap. Québec'te 14 yaşından küçükler için veli izni gerekir: 14 yaşından küçüksen kullanım verisi sorusuna Hayır de. 13 yaş altı bir çocuğun verisini işlediğimizi öğrenirsek denetimimizdeki veriyi sileriz.</p>
 <h3>11. Güvenlik</h3>
 <p>Oyun sunucumuz yoktur. Firebase ve AdMob konsolları geliştiricinin Google hesabıyla korunur.</p>
 <h3>12. Test sürümleri ve mağaza raporları</h3>
@@ -87,7 +93,7 @@ th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertica
 <p>Değişiklikleri bu sayfada yeni tarihle yayımlarız.</p>
 </section>
 <section id="kvkk" lang="tr">
-<p><strong>Bozkırın Efendileri KVKK Aydınlatma Metni</strong><br>Yürürlük: 24 Aralık 2026</p>
+<p><strong>Bozkırın Efendileri KVKK Aydınlatma Metni</strong><br>Yürürlük: 25 Aralık 2026</p>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca, oyunu oynarken işlenen kişisel verilerin hakkında seni bilgilendiriyoruz. Bu metin yalnız bilgi verir, onay istemez.</p>
 <h3>1. Veri sorumlusu</h3>
 <ul>
